@@ -33,7 +33,7 @@ public class PostureHUDMonitor : MonoBehaviour
     void Update()
     {
         // 右コントローラーのAボタン（またはSpaceキー）で初期位置を記録
-        if (OVRInput.GetDown(OVRInput.Button.One, OVRInput.Controller.RTouch) || Input.GetKeyDown(KeyCode.Space))
+        if (OVRInput.GetDown(OVRInput.Button.One, OVRInput.Controller.RTouch))
         {
             Calibrate();
         }
